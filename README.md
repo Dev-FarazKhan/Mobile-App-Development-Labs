@@ -4,9 +4,9 @@ Academic laboratory portfolio documenting practical exercises in mobile applicat
 
 ## Lab portfolio
 
-| Lab | Topic |
-| --- | --- |
-| 01 | Java & XML Exercises |
+| Lab | Topic | Assignment |
+| --- | --- | --- |
+| 01 | Java & XML Exercises | [Download DOCX](https://github.com/Dev-FarazKhan/Mobile-App-Development-Labs/raw/refs/heads/main/Lab-01-Java-XML-Assignment.docx) |
 
 ## Learning objectives
 
@@ -20,6 +20,6 @@ Java · XML · Android development fundamentals
 
 ## Organization
 
-Each lab is intended to have its own numbered directory containing the original assignment and relevant supporting materials. This repository is maintained separately from application development projects.
+Assignments are organized by lab number and topic, with downloadable documents for convenient academic review. This repository is maintained separately from application development projects.
 
 **Course:** Mobile App
